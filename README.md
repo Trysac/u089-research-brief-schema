@@ -1,7 +1,6 @@
 # research-brief-schema
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-research-brief-schema)](https://pypi.org/project/trysac-research-brief-schema/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-research-brief-schema)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u089-research-brief-schema/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u089-research-brief-schema/actions/workflows/ci.yml)
 
 Typed contracts and a dependency-free validator for research briefs and monitored topics, with cross-field rules and JSON Schema 2020-12 export
@@ -15,10 +14,12 @@ a complete list of errors per document, and an exported schema for other languag
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-research-brief-schema
+pip install "git+https://github.com/Trysac/u089-research-brief-schema"
 # or
-uv add trysac-research-brief-schema
+uv add "git+https://github.com/Trysac/u089-research-brief-schema"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
