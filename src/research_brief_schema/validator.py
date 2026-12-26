@@ -282,7 +282,8 @@ def _parse_datetime(text: str) -> datetime | None:
     if len(text) > limits.MAX_DATETIME_LENGTH:
         return None
     match = _DATETIME_RE.fullmatch(text)
-    if match is None:
+    # RFC 3339 has no hour 24, but datetime.fromisoformat accepts it on Python 3.14.
+    if match is None or text[11:13] == "24":
         return None
     fraction = match.group(1)
     zone = match.group(2)
